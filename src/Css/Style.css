@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* <=========Banner Section=====> */
+.banner-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  padding: 100px 0 100px;
+  background-image: url("img/bg1-BGieQ7wf.jpg");
+  position: relative;
+}
+.banner-main .banner-main-img {
+  width: 100%;
+  height: 500px;
+  object-fit: contain;
+  -webkit-animation: up-down 2.5s infinite alternate;
+  animation: up-down 2.5s infinite alternate;
+  position: relative;
+}
+@keyframes up-down {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-20px);
+  }
+}
+.bookfrm-img {
+  -webkit-animation: left-right 2.5s infinite alternate;
+  animation: up-down 2.5s infinite alternate;
+}
+@keyframes up-down {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-20px);
+  }
+}
+.banner-main .bubel-1 {
+  position: absolute;
+  top: 140px;
+  -webkit-animation: up-down 2.5s infinite alternate;
+  animation: up-down 2.5s infinite alternate;
+}
+.banner-main .banner-shape {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  bottom: -8px;
+}
+.banner-main .banner-shape img {
+  width: 100%;
+}
+/* <=====About home page====> */
+.about-home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  padding: 100px 0 100px;
+}
+
+.about-home .about-img-1 {
+  border-radius: 0 60px 60px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.about-home .about-img-2 {
+  border-radius: 60px 0 60px 60px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.about-home .about-img-3 {
+  border-radius: 60px 60px 60px 0;
+  margin-left: 50px;
+  margin-right: auto;
+}
+.about-home .exp-box {
+  height: 250px;
+  width: 250px;
+  padding: 20px;
+  text-align: center;
+  background-color: #fee74a;
+  border-radius: 60px 60px 0;
+  position: relative;
+  margin-left: 64px;
+}
+.about-home .exp-box::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  left: 10px;
+  right: 0;
+  top: 10px;
+  bottom: 0;
+  margin: auto;
+  border: 2px solid #042338;
+  border-radius: 60px 60px 0;
+}
+.about-home .about-svg-img {
+  height: 50px;
+  width: 50px;
+  background-color: #f6fbff;
+}
+.about-jobs-card {
+  position: relative;
+}
+.about-jobs-card {
+  position: relative;
+}
+.about-jobs-card::before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  border: 3px solid #32aaff;
+  border-radius: 15px;
+  top: -15px;
+  left: -20px;
+  padding: 5px;
+}
+/* <==============================> */
+.services-card .service-card-num {
+  -webkit-transition: all 0.5s;
+  -ms-transition: all 0.5s;
+  transition: all 0.5s;
+  z-index: 9;
+  font-size: 80px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  line-height: 80px;
+  -webkit-text-stroke: 2px #042338;
+  text-shadow: 0 10px 0 #fee74a;
+  color: transparent;
+}
+.service-box {
+  width: 400px !important;
+}
+.get-dservice-card {
+  background-image: url(/img/line-bg3-Bblbk4dT.png);
+  background-position: left;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.t-box1 {
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: auto;
+}
+.t-box2 {
+  position: absolute;
+  left: 12px;
+  right: 0;
+  margin: auto;
+  bottom: 0;
+}
+.t-box3 {
+  position: absolute;
+
+  left: 50px;
+  bottom: 208px;
+}
+.t-box4 {
+  position: absolute;
+  left: 471px;
+  bottom: 208px;
+}
+.t-box4 img {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+}
+.t-box1 img {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+}
+.t-box2 img {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+}
+.t-box3 img {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+}
+.blog-btn-icon {
+  font-size: 30px;
+  position: relative;
+  top: 6px;
+}
+/* <===============Teams Card=====> */
+.team-cards {
+  height: 500px;
+  padding: 20px;
+  position: relative;
+}
+
+.team-cards .team-img {
+  mask-image: url(/img/maskimg.png);
+  mask-position: center center;
+  mask-size: cover;
+  mask-repeat: no-repeat;
+  margin: auto;
+  position: relative;
+}
+
+.team-cards .team-img img {
+  max-width: 100%;
+  height: auto;
+}
